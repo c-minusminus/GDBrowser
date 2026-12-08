@@ -156,4 +156,4 @@ app.get('*', function(req, res) {
   res.redirect('/search/404%20')
 });
 
-app.listen(2000);
+app.listen(process.env.PORT || 2000, "0.0.0.0");
