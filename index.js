@@ -20,7 +20,7 @@ fs.readdirSync('./api').forEach(x => {
 
 app.secret = 'Wmfd2893gb7'
 
-const secrets = require("./misc/secretStuff.json")
+const secrets = require("./secretStuff.json")
 app.id = secrets.id
 app.gjp = secrets.gjp
 //these are the only two things in secretStuff.json, both are only used for level leaderboards
